@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Comilla</string>
+    <string name="live_hint">Recognized text appears here. Face the camera and mouth a sentence. 识别结果显示在这里。</string>
+</resources>

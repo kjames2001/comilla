@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- stylised lips on dark field -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M30,54 C38,44 46,42 54,48 C62,42 70,44 78,54 C70,64 62,66 54,60 C46,66 38,64 30,54 Z" />
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M36,54 C44,50 64,50 72,54 C64,58 44,58 36,54 Z" />
+</vector>

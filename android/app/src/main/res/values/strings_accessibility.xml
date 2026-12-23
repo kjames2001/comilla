@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Used only to insert recognized text into the field you are focused on. Comilla never reads window contents otherwise.</string>
+</resources>

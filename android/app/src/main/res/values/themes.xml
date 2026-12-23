@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Comilla" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#D4AF37</item>
+        <item name="colorPrimaryDark">#1A1A1A</item>
+        <item name="android:statusBarColor">#1A1A1A</item>
+        <item name="android:windowBackground">#121212</item>
+    </style>
+</resources>

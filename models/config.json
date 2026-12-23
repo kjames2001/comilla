@@ -1,0 +1,32 @@
+{
+  "a_upsample_ratio": 1,
+  "adim": 768,
+  "aheads": 12,
+  "architectures": [
+    "AutoVSR"
+  ],
+  "cnn_module_kernel": 31,
+  "ctc_type": "builtin",
+  "ddim": 768,
+  "dheads": 12,
+  "dlayers": 6,
+  "dropout_rate": 0.1,
+  "dunits": 3072,
+  "elayers": 12,
+  "eunits": 3072,
+  "lsm_weight": 0.1,
+  "macaron_style": true,
+  "model_type": "auto_vsr",
+  "mtlalpha": 0.1,
+  "odim": 5049,
+  "rel_pos_type": "latest",
+  "relu_type": "swish",
+  "torch_dtype": "float32",
+  "transformer_attn_dropout_rate": 0.1,
+  "transformer_encoder_attn_layer_type": "rel_mha",
+  "transformer_input_layer": "conv3d",
+  "transformer_length_normalized_loss": false,
+  "transformers_version": "4.47.0",
+  "use_cnn_module": true,
+  "zero_triu": false
+}

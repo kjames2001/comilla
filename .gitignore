@@ -5,3 +5,28 @@
 __pycache__/
 *.pyc
 dist/
+
+# Android / Gradle build output
+.gradle/
+build/
+local.properties
+.kotlin/
+captures/
+*.apk
+*.aab
+*.keystore
+
+# Model weights (large; research-licensed — fetch via fetch_model.sh / export pipeline)
+models/*.safetensors
+models/*.pth
+models/*.onnx
+models/*.task
+
+# Test fixtures (research dataset clips, not redistributable)
+fixtures/
+fixtures_zh/
+
+# Misc
+logs/
+nohup.out
+*.log
